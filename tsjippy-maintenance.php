@@ -5,7 +5,7 @@ namespace TSJIPPY\MAINTENANCE;
 /**
  * Plugin Name:          Tsjippy Maintenance
  * Description:          When you enable this plugin your website will be put in maintenance mode. That means the frontend of your website will be no longer accessible. The backend (wp-admin) is still available.
- * Version:              10.7.5
+ * Version:              10.7.6
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
